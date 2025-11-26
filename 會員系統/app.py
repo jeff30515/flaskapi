@@ -8,13 +8,7 @@ from pymongo import MongoClient
 from pymongo.mongo_client import MongoClient
 from pymongo.server_api import ServerApi
 from bson.objectid import ObjectId
-uri = "mongodb+srv://jeff30515:anny880618@mycluster.wiczmi9.mongodb.net/?appName=MyCluster"
-app = Flask(__name__, static_url_path='/', static_folder='public') 
-app.secret_key="super secret key"  #設定session所需的密鑰
 
-client = pymongo.MongoClient(uri, server_api=ServerApi('1'))
-db=client.memeber_system  #選擇資料庫
-print("資料庫連線成功")
 
 @app.route("/")  #設定路由
 def index():
