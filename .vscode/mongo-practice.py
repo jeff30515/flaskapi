@@ -10,9 +10,7 @@ from pymongo.mongo_client import MongoClient
 from pymongo.server_api import ServerApi
 from bson.objectid import ObjectId
 
-uri = "mongodb+srv://jeff30515:anny880618@mycluster.wiczmi9.mongodb.net/?appName=MyCluster"
-# Create a new client and connect to the server
-db = MongoClient(uri, server_api=ServerApi('1'))
+
 
 
 # Send a ping to confirm a successful connection
